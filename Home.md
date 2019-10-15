@@ -5,9 +5,12 @@ IonTorrentのTorrentSuite上で動作するジェノタイピングとゲノム�
 
 ## プラグインのダウンロード
  
-IonBreedersは3つのプラグインからできています。このプラグインは圧縮ファイル(zip形式)で、Githubの最新のCodeページからダウンロードすることができます。
+GenomicPredictionは圧縮ファイル(zip形式)で、Githubの最新のCodeページからダウンロードすることができます。  
+インストールに必要なファイルは、IonBreeders_GenomicPrediction.zipです。
 
-ダンロードに必要なファイル名それぞれ、IonBreeders_ABH.zip、 IonBreeders_Imputation.zip、 IonBreeders_GenomicSelection.zipの３つです。
+1. Click the **`Clone or download`** in the upper right and **`Download ZIP`** button to save a zipped archive to you local computer.
+<kbd><img src="https://user-images.githubusercontent.com/40309394/66795304-3274bc00-ef3f-11e9-91c1-bc3b86d8bde4.png"/></kbd>
+2. Unzip the downloaded IonBreeders_GenomicPrediction-master.zip file.
 
 
 ## インストール
@@ -25,7 +28,7 @@ Torrentブラウザからプラグインを自動でインストールするス�
 
 ![2](https://user-images.githubusercontent.com/40309394/54819228-8fc4c980-4cde-11e9-92ba-1d4b64e70e64.png) 
 
-3.	 **`Install or Upgrade Plugin`** タブ内のSelect Fileをクリックしてダウンロードしたzipファイルを指定し **`Upload and Install`**をクリックしてください。
+3.	 **`Install or Upgrade Plugin`** タブ内のSelect FileをクリックしてダウンロードしたIonBreeders_GenomicPrediction-masterフォルダ内にあるIonBreeders_GenomicPrediction.zipファイルを指定し **Upload and Install**をクリックしてください。
  
 ![3](https://user-images.githubusercontent.com/40309394/54819317-e29e8100-4cde-11e9-91a8-3873b1263a93.png)
 
