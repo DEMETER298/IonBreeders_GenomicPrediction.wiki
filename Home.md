@@ -8,9 +8,12 @@ IonTorrentのTorrentSuite上で動作するジェノタイピングとゲノム�
 GenomicPredictionは圧縮ファイル(zip形式)で、Githubの最新のCodeページからダウンロードすることができます。  
 インストールに必要なファイルは、IonBreeders_GenomicPrediction.zipです。
 
-1. Click the **`Clone or download`** in the upper right and **`Download ZIP`** button to save a zipped archive to you local computer.
-<kbd><img src="https://user-images.githubusercontent.com/40309394/66795304-3274bc00-ef3f-11e9-91c1-bc3b86d8bde4.png"/></kbd>
-2. Unzip the downloaded IonBreeders_GenomicPrediction-master.zip file.
+
+1. **`GenomicPrediction.zip`** をクリックすると**`View raw`**と下部に表示されます。
+
+2. **`View raw`**をクリックすると、自分のPCにzipファイルをダウンロードすることができます。
+
+2. ダウンロードしたGenomicPrediction.zipファイルは解凍しないでインストール作業に進んでください。
 
 
 ## インストール
@@ -161,3 +164,5 @@ IonBreedersソフトウェアの利用は、非商用に限ります。
 Ogiso-Tanaka E, Yabe S and Tanaka T (2019)
 
 **IonBreeders: semi-automated bioinformatics plugins toward genomics-assisted breeding.**
+
+Breeding Science (in press)
